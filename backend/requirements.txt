@@ -1,0 +1,30 @@
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+motor==3.3.2
+pymongo==4.7.2
+pydantic[email]==2.7.1
+pydantic-settings==2.2.1
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+pyotp==2.9.0
+python-multipart==0.0.9
+redis==5.0.4
+celery==5.3.6
+cryptography==42.0.7
+python-dotenv==1.0.1
+python-socketio==5.11.2
+aiosmtplib==3.0.1
+httpx==0.27.0
+structlog==24.1.0
+pytz==2024.1
+
+# Optional heavy ML/blockchain deps — install separately if needed:
+# web3==6.18.0
+# deepface==0.0.93
+# tensorflow==2.15.1
+# scikit-learn==1.4.2
+# numpy==1.26.4
+# opencv-python-headless==4.9.0.80
+# slowapi==0.1.9
+# sentence-transformers==2.7.0
+# transformers==4.40.1

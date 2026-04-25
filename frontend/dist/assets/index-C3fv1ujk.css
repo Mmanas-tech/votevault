@@ -1,0 +1,1 @@
+@tailwind base;@tailwind components;@tailwind utilities;:root{--accent: #6c63ff;color-scheme:dark}body{margin:0;font-family:Inter,system-ui,sans-serif;background:radial-gradient(circle at 20% 10%,#16162b,#0a0a0f 45%,#08080d);color:#f0f0ff}*{box-sizing:border-box}
